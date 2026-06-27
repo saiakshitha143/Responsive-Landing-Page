@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelora - Explore The World Create Memories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-plane-departure"></i>
+                <span>Travelora</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li class="nav-item"><a href="#experiences" class="nav-link">Experiences</a></li>
+                <li class="nav-item"><a href="#deals" class="nav-link">Deals</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="btn-primary" onclick="openBookingModal()">Book Now</button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Explore The World<br>Create Memories</h1>
+            <p class="hero-subtitle">Discover breathtaking destinations, unique experiences, and unforgettable adventures.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large" onclick="scrollToSection('destinations')">
+                    <i class="fas fa-map-marked-alt"></i> Explore Destinations
+                </button>
+                <!-- <button class="btn-secondary btn-large" onclick="playVideo()">
+                    <i class="fas fa-play-circle"></i> Watch Video
+                </button> -->
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>Get the best deals on every booking. We match any lower price you find.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Handpicked Hotels</h3>
+                    <p>Carefully selected for your comfort, quality, and exceptional service.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>We're here for you anytime, anywhere. Round-the-clock assistance.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Booking</h3>
+                    <p>Book with confidence and peace of mind. Your data is protected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Top places loved by travelers around the world</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <!-- Bali -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800" alt="Bali, Indonesia">
+                        <div class="destination-badge">Popular</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Bali</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> Indonesia</span>
+                        </div>
+                        <p class="destination-description">Experience tropical paradise with stunning beaches, ancient temples, and vibrant culture.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 7 Days</span>
+                            <span><i class="fas fa-user"></i> 2-10 People</span>
+                            <span><i class="fas fa-star"></i> 4.9 (2.1k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$899</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Bali')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maldives -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800" alt="Maldives">
+                        <div class="destination-badge hot">Hot Deal</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Maldives</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> Maldives</span>
+                        </div>
+                        <p class="destination-description">Luxury overwater bungalows, crystal clear waters, and world-class diving experiences.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 5 Days</span>
+                            <span><i class="fas fa-user"></i> 2-6 People</span><br>
+                            <span><i class="fas fa-star"></i> 5.0 (1.8k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$1,299</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Maldives')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Swiss Alps -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800" alt="Swiss Alps">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Swiss Alps</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> Switzerland</span>
+                        </div>
+                        <p class="destination-description">Breathtaking mountain scenery, world-class skiing, and charming alpine villages.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 6 Days</span>
+                            <span><i class="fas fa-user"></i> 2-8 People</span><br>
+                            <span><i class="fas fa-star"></i> 4.8 (1.5k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$1,599</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Swiss Alps')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Santorini -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMDqW-xGDNmgaz2mYJP_oV4Sy387oIBvkfiu4F9qoIBw&s=10" alt="Santorini">
+                        <div class="destination-badge">Trending</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Santorini</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> Greece</span>
+                        </div>
+                        <p class="destination-description">Iconic white-washed buildings, stunning sunsets, and romantic Aegean Sea views.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 5 Days</span>
+                            <span><i class="fas fa-user"></i> 2-6 People</span><br>
+                            <span><i class="fas fa-star"></i> 4.9 (2.3k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$1,199</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Santorini')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dubai -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEmklrmZG_YZQ9JaGSW4L76qBhce48tMMipqtCfva0jQ&s=10" alt="Dubai">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Dubai</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> UAE</span>
+                        </div>
+                        <p class="destination-description">Modern architecture, luxury shopping, desert safaris, and vibrant nightlife.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 5 Days</span>
+                            <span><i class="fas fa-user"></i> 2-10 People</span>
+                            <span><i class="fas fa-star"></i> 4.7 (1.9k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$999</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Dubai')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+                        <div class="destination-badge hot">Best Seller</div>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Paris</h3>
+                            <span class="destination-country"><i class="fas fa-map-marker-alt"></i> France</span>
+                        </div>
+                        <p class="destination-description">The city of love, art, and cuisine. Explore iconic landmarks and charming streets.</p>
+                        <div class="destination-features">
+                            <span><i class="fas fa-clock"></i> 6 Days</span>
+                            <span><i class="fas fa-user"></i> 2-8 People</span><br>
+                            <span><i class="fas fa-star"></i> 4.9 (3.2k reviews)</span>
+                        </div>
+                        <div class="destination-footer">
+                            <div class="price">
+                                <span class="price-label">From</span>
+                                <span class="price-amount">$1,399</span>
+                            </div>
+                            <button class="btn-primary" onclick="openBookingModal('Paris')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <button class="btn-secondary btn-large">View All Destinations <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section class="experiences" id="experiences">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unforgettable Experiences</h2>
+                <p class="section-subtitle">Create memories that will last a lifetime</p>
+            </div>
+            
+            <div class="experiences-grid">
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=800" alt="Adventure">
+                    </div>
+                    <div class="experience-content">
+                        <i class="fas fa-hiking experience-icon"></i>
+                        <h3>Adventure Tours</h3>
+                        <p>From mountain climbing to white water rafting, experience the thrill of adventure with expert guides.</p>
+                        <ul class="experience-list">
+                            <li><i class="fas fa-check"></i> Professional guides</li>
+                            <li><i class="fas fa-check"></i> Safety equipment included</li>
+                            <li><i class="fas fa-check"></i> Small group sizes</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="experience-card reverse">
+                    <div class="experience-image">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800" alt="Cultural">
+                    </div>
+                    <div class="experience-content">
+                        <i class="fas fa-landmark experience-icon"></i>
+                        <h3>Cultural Immersion</h3>
+                        <p>Connect with local communities, learn traditional crafts, and experience authentic local cuisine.</p>
+                        <ul class="experience-list">
+                            <li><i class="fas fa-check"></i> Local expert guides</li>
+                            <li><i class="fas fa-check"></i> Authentic experiences</li>
+                            <li><i class="fas fa-check"></i> Cultural workshops</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800" alt="Wellness">
+                    </div>
+                    <div class="experience-content">
+                        <i class="fas fa-spa experience-icon"></i>
+                        <h3>Wellness & Relaxation</h3>
+                        <p>Rejuvenate your mind and body with our curated wellness retreats and spa experiences.</p>
+                        <ul class="experience-list">
+                            <li><i class="fas fa-check"></i> Luxury spa resorts</li>
+                            <li><i class="fas fa-check"></i> Yoga & meditation</li>
+                            <li><i class="fas fa-check"></i> Healthy cuisine</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Why Choose Travelora?</h2>
+                    <p class="about-text">With over 15 years of experience in the travel industry, we've helped millions of travelers create unforgettable memories. Our passion is to make your dream vacation a reality.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Happy Travelers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">120+</div>
+                            <div class="stat-label">Destinations</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Verified Reviews</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Flexible Booking</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Travel Guides</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best Price Guarantee</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-images">
+                    <div class="about-image-main">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800" alt="Travel">
+                    </div>
+                    <div class="about-image-secondary">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=400" alt="Adventure">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section class="deals" id="deals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Special Deals & Offers</h2>
+                <p class="section-subtitle">Limited time offers - Book now and save big!</p>
+            </div>
+            
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <div class="deal-badge">Save 30%</div>
+                    <div class="deal-content">
+                        <h3>Early Bird Special</h3>
+                        <p>Book 3 months in advance and get 30% off on selected destinations</p>
+                        <div class="deal-valid">Valid until: Dec 31, 2028</div>
+                        <button class="btn-primary" onclick="openBookingModal()">Claim Offer</button>
+                    </div>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge hot">Save $200</div>
+                    <div class="deal-content">
+                        <h3>Honeymoon Package</h3>
+                        <p>Romantic getaways with special amenities and couples spa treatments</p>
+                        <div class="deal-valid">Valid until: Nov 30, 2028</div>
+                        <button class="btn-primary" onclick="openBookingModal()">Claim Offer</button>
+                    </div>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-badge">Group Discount</div>
+                    <div class="deal-content">
+                        <h3>Travel with Friends</h3>
+                        <p>Groups of 6+ get 20% off and one free upgrade</p>
+                        <div class="deal-valid">Valid until: Jan 15, 2028</div>
+                        <button class="btn-primary" onclick="openBookingModal()">Claim Offer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-subtitle">Have questions? We're here to help you plan your perfect trip.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Visit Us</h4>
+                                <p>123 Travel Street, Suite 100<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <p>info@travelora.com<br>support@travelora.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Working Hours</h4>
+                                <p>Mon - Fri: 9:00 AM - 8:00 PM<br>Sat - Sun: 10:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send us a Message</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="firstName" required>
+                                <label for="firstName">First Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="lastName" required>
+                                <label for="lastName">Last Name</label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone">
+                            <label for="phone">Phone Number</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="subject" required>
+                                <option value="" disabled selected></option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="support">Customer Support</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="subject">Subject</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-large btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support">
+        <div class="container">
+            <div class="support-grid">
+                <div class="support-card">
+                    <i class="fas fa-headset support-icon"></i>
+                    <h3>24/7 Customer Support</h3>
+                    <p>Our dedicated support team is available around the clock to assist you with any questions or concerns.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Live chat support</li>
+                        <li><i class="fas fa-check"></i> Email assistance</li>
+                        <li><i class="fas fa-check"></i> Phone support</li>
+                        <li><i class="fas fa-check"></i> Emergency hotline</li>
+                    </ul>
+                </div>
+                
+                <div class="support-card">
+                    <i class="fas fa-user-tie support-icon"></i>
+                    <h3>Personal Travel Guide</h3>
+                    <p>Get matched with an experienced travel guide who will help you plan every detail of your trip.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Personalized itineraries</li>
+                        <li><i class="fas fa-check"></i> Local expertise</li>
+                        <li><i class="fas fa-check"></i> Insider tips</li>
+                        <li><i class="fas fa-check"></i> On-trip support</li>
+                    </ul>
+                </div>
+                
+                <div class="support-card">
+                    <i class="fas fa-shield-alt support-icon"></i>
+                    <h3>Travel Protection</h3>
+                    <p>Travel with confidence knowing you're covered with our comprehensive travel protection plans.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Trip cancellation</li>
+                        <li><i class="fas fa-check"></i> Medical coverage</li>
+                        <li><i class="fas fa-check"></i> Lost luggage</li>
+                        <li><i class="fas fa-check"></i> 24/7 assistance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-plane-departure"></i>
+                        <span>Travelora</span>
+                    </div>
+                    <p>Your trusted partner in creating unforgettable travel experiences. Explore the world with confidence.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#deals">Deals</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Booking Guide</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers and travel inspiration.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travelora. All rights reserved. Made with <i class="fas fa-heart"></i> for travelers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+            <div class="modal-header">
+                <h2>Book Your Adventure</h2>
+                <p>Fill in your details and we'll get back to you within 24 hours</p>
+            </div>
+            
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="bookingName" required>
+                        <label for="bookingName">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="bookingEmail" required>
+                        <label for="bookingEmail">Email Address</label>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="bookingPhone" required>
+                        <label for="bookingPhone">Phone Number</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="bookingDestination" placeholder="Select Destination">
+                        <label for="bookingDestination">Preferred Destination</label>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="date" id="bookingDate" required>
+                        <label for="bookingDate">Preferred Date</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="bookingGuests" min="1" value="2" required>
+                        <label for="bookingGuests">Number of Guests</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <textarea id="bookingNotes" rows="3"></textarea>
+                    <label for="bookingNotes">Special Requests (Optional)</label>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="bookingTerms" required>
+                    <label for="bookingTerms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></label>
+                </div>
+                
+                <button type="submit" class="btn-primary btn-large btn-full">
+                    <i class="fas fa-paper-plane"></i> Submit Booking Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal video-modal" id="videoModal">
+        <div class="modal-content video-content">
+            <button class="modal-close" onclick="closeVideoModal()">&times;</button>
+            <div class="video-wrapper">
+                <iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
